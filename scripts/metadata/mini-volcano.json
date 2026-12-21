@@ -1,0 +1,12 @@
+{
+  "id": "mini-volcano",
+  "kind": "sticker",
+  "name": "Mini Volcano",
+  "category": "silly",
+  "subject": "a small friendly volcano with a brown-and-green body erupting a gentle fountain of sparkly orange lava and a little smoke puff, with a cute sleepy face",
+  "model": "gemini-nano-banana-3",
+  "aspectRatio": "1:1",
+  "usedStyleReferences": 2,
+  "prompt": "Whimsical hand-illustrated children's storybook style: soft gouache and watercolor washes with visible paper grain, warm cheerful palette (honey yellow, strawberry red, moss green, dusty teal, plum, cream), slightly wobbly confident hand-drawn ink outlines in warm dark brown, gentle painterly shading with soft warm light from the upper left, expressive friendly faces, chunky rounded proportions, moderate detail. Looks like a page from a beloved vintage picture book. No text, no letters, no watermark.\nMake a single die-cut paper STICKER of: a small friendly volcano with a brown-and-green body erupting a gentle fountain of sparkly orange lava and a little smoke puff, with a cute sleepy face.\nRequirements: exactly one subject, shown completely (nothing cropped), centered with generous margin, front or three-quarter view. The subject is surrounded by a clean, thick, smooth, uniform white die-cut sticker border (about 4% of the image width) that follows its silhouette with soft rounded corners. Outside the white border: a perfectly flat solid pure magenta (#FF00FF) background with nothing else on it. No drop shadow, no cast shadow, no ground, no text. Use the attached image only as a STYLE reference (line quality, colors, texture); do not copy its objects.",
+  "generatedAt": "2026-12-21T09:35:15.128Z"
+}

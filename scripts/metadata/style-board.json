@@ -1,0 +1,10 @@
+{
+  "id": "style-board",
+  "kind": "style",
+  "name": "Style board",
+  "model": "gemini-nano-banana-3",
+  "aspectRatio": "1:1",
+  "usedStyleReference": false,
+  "prompt": "Whimsical hand-illustrated children's storybook style: soft gouache and watercolor washes with visible paper grain, warm cheerful palette (honey yellow, strawberry red, moss green, dusty teal, plum, cream), slightly wobbly confident hand-drawn ink outlines in warm dark brown, gentle painterly shading with soft warm light from the upper left, expressive friendly faces, chunky rounded proportions, moderate detail. Looks like a page from a beloved vintage picture book. No text, no letters, no watermark.\nCreate a small art-direction style board on a plain warm cream paper background: show 4 simple sample objects painted in this exact style, arranged in a 2x2 grid with space between them: a red teapot, a sleeping fox curled up, a glowing toadstool, and a yellow rubber boat. Each is outlined in warm brown ink with watercolor fill and paper grain. No text.",
+  "generatedAt": "2026-12-21T08:53:39.111Z"
+}

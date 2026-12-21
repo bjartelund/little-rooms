@@ -1,0 +1,10 @@
+{
+  "id": "mushroom-cottage",
+  "kind": "room",
+  "name": "The Mushroom Cottage",
+  "model": "gemini-nano-banana-3",
+  "aspectRatio": "4:3",
+  "usedStyleReference": true,
+  "prompt": "Whimsical hand-illustrated children's storybook style: soft gouache and watercolor washes with visible paper grain, warm cheerful palette (honey yellow, strawberry red, moss green, dusty teal, plum, cream), slightly wobbly confident hand-drawn ink outlines in warm dark brown, gentle painterly shading with soft warm light from the upper left, expressive friendly faces, chunky rounded proportions, moderate detail. Looks like a page from a beloved vintage picture book. No text, no letters, no watermark.\nIllustrate the empty interior of a cozy cottage carved inside a giant mushroom, drawn as a full-page storybook scene, landscape 4:3. Gentle front-facing view with slight perspective: curved warm honey-wood walls that bow outward like the inside of a barrel, visible curved ceiling beams meeting under the mushroom cap's gills at the very top, a large round window with a wooden frame on the back wall showing a soft green forest with a pale sky, golden sunbeams falling diagonally across the room, a wide wooden plank floor taking the lower third with warm light patches, a small arched wooden door set into the back wall at the far left, tiny colorful mushrooms and ferns sprouting in unexpected places (a few in the corners, along the baseboard, one growing from a beam), a little moss and ivy, a few glowing dust motes. The room is COMPLETELY EMPTY of furniture, rugs, lamps, characters, pictures and objects: lots of open wall and open floor space to place stickers. Rich but uncluttered, cohesive, full-bleed to the edges, no frame, no border.",
+  "generatedAt": "2026-12-21T08:53:53.017Z"
+}
